@@ -2,52 +2,56 @@
 
 ### Gentle stories for growing hearts. Small stories. Brave beginnings. 🌱
 
-Welcome to the creative world of **LéoN NoèL**, an independent author creating gentle, meaningful and bilingual stories for children and families.
+Welcome to the creative world of **LéoN NoèL**, an independent author developing meaningful stories, children's books and creative resources inspired by emotions, imagination and everyday experiences.
 
-**Yok Stories** is a growing collection of children's books and creative resources designed to explore emotions, everyday experiences, friendship, discovery and the little moments that shape childhood.
+**Yok Stories** is an evolving literary universe where little stories open the door to big feelings, discoveries and conversations.
 
-🌐 **Visit the official website:**  
+🌐 **Discover the official website:**
+
 https://leonnoelauthor.github.io/yokstories-site/
 
 ---
 
-## 📚 Discover Yok Stories
+## 📚 Discover the world of Yok Stories
 
-Yok Stories brings together illustrated children's books, bilingual storytelling and resources that encourage emotional awareness, curiosity and imagination.
+Yok Stories brings together children's literature, bilingual storytelling and creative ideas designed to encourage emotional awareness, curiosity and imagination.
 
-The collection is created to help young readers discover the world around them, find words for their feelings and enjoy the magic of stories.
+The collection is growing, with several books and projects at different stages of development, preparation and publication.
 
-### Current bilingual book releases
+Not every title is available yet. New stories and releases will be introduced progressively.
 
-| English | Français | Format |
-|---|---|---|
-| Yok Says Hello | Yok dit bonjour | Paperback |
-| Yok Finds the Words | Yok trouve les mots | Paperback |
+### ✨ Coming soon
 
-Discover the books through the official website.
+**The Léan**
+
+An upcoming literary release currently in development, with its first release planned for January.
+
+More details will be shared as the project progresses.
 
 ---
 
-## 🌿 Explore the website
+## 🌿 Explore the creative universe
 
-The website brings together different areas of the Yok Stories universe:
+The LéoN NoèL website brings together different areas of the project:
 
-- **Books** — Discover the growing collection of children's stories.
-- **Bilingual Stories** — Explore English and French editions.
-- **Everyday Experiences** — Stories inspired by familiar childhood moments.
-- **Emotional Literacy** — Gentle approaches to understanding and expressing feelings.
-- **Resources** — Creative materials and activities for families and educators.
-- **Yok's World** — Discover the characters and the world behind the stories.
+- **Books** — Discover published titles and explore upcoming releases.
+- **Bilingual Stories** — English and French storytelling.
+- **Everyday Experiences** — Stories inspired by familiar moments and experiences.
+- **Emotional Literacy** — Creative approaches to understanding and expressing feelings.
+- **Resources** — Materials and ideas for families, educators and young readers.
+- **Yok's World** — Explore the characters and the universe behind the stories.
 
 ---
 
 ## 💛 Our philosophy
 
-We believe that little stories can open big conversations.
+We believe little stories can open big conversations.
 
-Children deserve stories that respect their feelings, encourage their imagination and make room for curiosity, kindness and discovery.
+Stories can help children discover their feelings, understand the world around them and develop their imagination.
 
-Yok Stories celebrates the small beginnings that can become meaningful memories.
+We celebrate curiosity, kindness, emotional expression and the little moments that become meaningful memories.
+
+**Small stories. Brave beginnings.**
 
 ---
 
@@ -66,7 +70,7 @@ This public repository contains the source files for the official LéoN NoèL au
 
 The website is published using **GitHub Pages**.
 
-The project includes:
+The repository includes:
 
 - HTML pages and website structure
 - CSS styling and layouts
@@ -77,14 +81,15 @@ The project includes:
 
 ---
 
-## 🔗 Find LéoN NoèL
+## 🔗 Follow LéoN NoèL
 
-- **Official website:** https://leonnoelauthor.github.io/yokstories-site/
-- **GitHub:** https://github.com/LeoNNoeLAuthor
-- **Instagram:** Follow LéoN NoèL
-- **Facebook:** Discover LéoN NoèL
-- **Pinterest:** Explore LéoN NoèL
+Stay connected and discover new stories, creative projects and upcoming releases.
+
+- 📸 **Instagram:** https://www.instagram.com/leonnoelauthor/
+- 📘 **Facebook:** https://www.facebook.com/LeoNNoelAuthor/
+- 📌 **Pinterest:** https://cz.pinterest.com/leonnoelauthor/
+- 🌐 **Official website:** https://leonnoelauthor.github.io/yokstories-site/
 
 ---
 
-*LéoN NoèL — Small stories. Brave beginnings. A world of possibilities.*
+*LéoN NoèL — A growing collection of stories, ideas and little beginnings.*
