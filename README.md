@@ -12,32 +12,40 @@ https://leonnoelauthor.github.io/yokstories-site/
 
 ---
 
-## 📚 Discover the books
+## 📚 Discover the LéoN NoèL Literary Universe
 
-The LéoN NoèL literary universe brings together illustrated children's stories and adventures designed to spark imagination, curiosity and a love of reading.
+The creative world of LéoN NoèL brings together several children's book collections, each with its own personality, storytelling approach and reading experience.
 
-The catalogue is growing, with several titles at different stages of development and publication.
+### 🌿 Yok Stories
+
+Gentle stories for growing hearts.
+
+Yok Stories explores childhood, emotions, everyday experiences and the little discoveries that help children understand themselves and the world around them.
+
+The collection also includes bilingual storytelling and resources supporting emotional literacy.
 
 ### 🌱 Léan Stories
 
 A collection of illustrated children's books created for younger readers.
 
 - 31 illustrated pages per book.
-- Gentle storytelling and engaging illustrations.
-- Stories designed to accompany little readers as they discover the world around them.
+- Gentle and engaging storytelling.
+- Designed for little readers and their growing imaginations.
 - First releases planned for January.
 
-### 🧭 Children's Adventure Books
+### 🧭 Adventure Books
 
-A collection of three hardcover adventure books, aimed at children who are ready to explore longer stories and discover new adventures.
+Three hardcover children's adventure books for readers ready to explore longer stories and exciting new worlds.
 
-These books offer another dimension to the LéoN NoèL literary universe, with a focus on imagination, exploration and storytelling.
+A collection celebrating imagination, curiosity, exploration and the joy of discovering what lies beyond the familiar.
 
-### ✨ More stories are on the way
+### ✨ A growing collection
 
-Not every title is available yet. New books and projects will be introduced progressively.
+The LéoN NoèL catalogue is continuously evolving.
 
-Follow LéoN NoèL to discover upcoming releases and developments.
+Some titles are already available, while others are being developed, prepared or awaiting publication.
+
+New stories and releases will be announced progressively.
 
 ---
 
