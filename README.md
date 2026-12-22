@@ -12,21 +12,32 @@ https://leonnoelauthor.github.io/yokstories-site/
 
 ---
 
-## 📚 Discover the world of Yok Stories
+## 📚 Discover the books
 
-Yok Stories brings together children's literature, bilingual storytelling and creative ideas designed to encourage emotional awareness, curiosity and imagination.
+The LéoN NoèL literary universe brings together illustrated children's stories and adventures designed to spark imagination, curiosity and a love of reading.
 
-The collection is growing, with several books and projects at different stages of development, preparation and publication.
+The catalogue is growing, with several titles at different stages of development and publication.
 
-Not every title is available yet. New stories and releases will be introduced progressively.
+### 🌱 Léan Stories
 
-### ✨ Coming soon
+A collection of illustrated children's books created for younger readers.
 
-**The Léan**
+- 31 illustrated pages per book.
+- Gentle storytelling and engaging illustrations.
+- Stories designed to accompany little readers as they discover the world around them.
+- First releases planned for January.
 
-An upcoming literary release currently in development, with its first release planned for January.
+### 🧭 Children's Adventure Books
 
-More details will be shared as the project progresses.
+A collection of three hardcover adventure books, aimed at children who are ready to explore longer stories and discover new adventures.
+
+These books offer another dimension to the LéoN NoèL literary universe, with a focus on imagination, exploration and storytelling.
+
+### ✨ More stories are on the way
+
+Not every title is available yet. New books and projects will be introduced progressively.
+
+Follow LéoN NoèL to discover upcoming releases and developments.
 
 ---
 
